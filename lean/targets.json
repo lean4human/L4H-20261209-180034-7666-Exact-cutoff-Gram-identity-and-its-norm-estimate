@@ -9,5 +9,34 @@
   "harness_revision": "7c4d354f939d2feac97eac7fb0ee0a1ef09fe091",
   "repository": "lean4human/L4H-20261209-180034-7666-Exact-cutoff-Gram-identity-and-its-norm-estimate",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $G_m$ be the inner-face Apollonian networks ($G_0$ a plane $K_4$ with outer vertices $a,b,c$ and centre $o$; $G_{m+1}$ inserts a vertex in each inner triangular face joined to its three corners, keeping old edges, outer face never subdivided). For $0\\le k<m$ let $H=V(G_k)$, $L=V(G_m)\\setminus H$ and let $B_{m,k}$ be the $H\\times L$ adjacency block of $G_m$. Let $f_k(v)$ be the number of inner faces of $G_k$ incident with $v$, and let $F_k$ be the symmetric zero-diagonal matrix with $F_k(u,v)$ equal to the number of inner faces of $G_k$ containing both $u\\ne v$. Put $D_k=\\operatorname{diag}(2^{-k}f_k(v):v\\in H)$ and $Q_{m,k}=2^{-m}B_{m,k}B_{m,k}^T$. With $t=m-k$: $Q_{m,k}=(1-2^{-t})D_k+t\\,2^{-m}F_k$ and $\\|Q_{m,k}-D_k\\|\\le3(1+2t)2^{-t}$ (Euclidean operator norm).",
+          "title": "Exact cutoff Gram identity and its norm estimate",
+          "value": "It shows that the normalized Gram matrix of the old-to-late block converges to the explicit diagonal matrix $D_k$, whose decreasing entries are $d_1,\\dots,d_{N_k}$; this identifies the limiting extreme spectrum.\n\nCount common neighbours in $L$ via face recurrences: each inner face splits into three, and pair-face counts are preserved. This gives the exact identity. The norm estimate follows from $f_k(v)\\le3\\cdot2^k$, row sums of $F_k$ equal to $2f_k(v)$, and the row-sum bound for symmetric nonnegative matrices."
+        },
+        "zh": {
+          "statement": "设 $G_m$ 为内部面 Apollonian 网络（$G_0$ 为平面 $K_4$，外部顶点 $a,b,c$，中心 $o$；$G_{m+1}$ 在每个内部三角形面中插入一个顶点并与其三个顶点相连，保留旧边，外部面从不细分）。对 $0\\le k<m$，令 $H=V(G_k)$，$L=V(G_m)\\setminus H$，$B_{m,k}$ 为 $G_m$ 的 $H\\times L$ 邻接块。令 $f_k(v)$ 为 $G_k$ 中与 $v$ 关联的内部面个数，$F_k$ 为对角线为零的对称矩阵，其中 $F_k(u,v)$（$u\\ne v$）为 $G_k$ 中同时含 $u,v$ 的内部面个数。令 $D_k=\\operatorname{diag}(2^{-k}f_k(v):v\\in H)$，$Q_{m,k}=2^{-m}B_{m,k}B_{m,k}^T$。记 $t=m-k$，则 $Q_{m,k}=(1-2^{-t})D_k+t\\,2^{-m}F_k$，且 $\\|Q_{m,k}-D_k\\|\\le3(1+2t)2^{-t}$（欧氏算子范数）。",
+          "title": "精确的截断 Gram 恒等式及其范数估计",
+          "value": "它表明旧点到后期点的块的归一化 Gram 矩阵收敛到显式对角矩阵 $D_k$，其递减对角元为 $d_1,\\dots,d_{N_k}$；由此确定极限的极端谱。\n\n通过面的递推（每个内部面分裂为三个，面对计数保持不变）计算 $L$ 中的公共邻点，得到精确恒等式。范数估计由 $f_k(v)\\le3\\cdot2^k$、$F_k$ 的行和等于 $2f_k(v)$ 以及对称非负矩阵的行和界得到。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "quote_1: bytes 7213..7363 sha256 971b6c67b00d86c7700500e3d331512a3ec15af667989c4e6aad4d4f01b9f24d; quote_2: bytes 6735..7060 sha256 802a44076d64cc910fabcd342ef5385cfa7c14c68e9c6068e79498465348d3c7",
+        "path": "README.md",
+        "prior_credit": "{\"authors\": [{\"affiliation\": \"ChronoAI Pte Ltd, Singapore\", \"name\": \"Haobo Ma\"}, {\"affiliation\": \"National University of Singapore; ChronoAI Pte Ltd, Singapore\", \"name\": \"Wenlin Zhang\"}], \"concept_doi\": \"10.5281/zenodo.23919070\", \"current_version\": 2, \"doi\": \"10.5281/zenodo.23919071\", \"license\": \"CC-BY-4.0\", \"source\": {\"bytes\": 12155, \"sha256\": \"9e1df1cece40ac4437e5f2788eaa76d5787ce82d06d3e754434e2c7c8144c982\", \"url\": \"/api/v1/collected-papers/radsarar-anando-2026-apollonian-second-eigenvalue/files/source?version=2\"}, \"work\": \"radsarar-anando-2026-apollonian-second-eigenvalue\"}",
+        "revision": "bedbe2107262d6c06b0e4c03f8426e0b1ab68599",
+        "sha256": "1ffac3521f335b57e233a923ba962d4d9c2f6b065e8619e60077a8398203208c"
+      },
+      "state": "preparing",
+      "target_digest": "72a0c1beacd89c72bde95e7a84479d7336210482592de73defb1dba6d42733f1"
+    }
+  }
 }
