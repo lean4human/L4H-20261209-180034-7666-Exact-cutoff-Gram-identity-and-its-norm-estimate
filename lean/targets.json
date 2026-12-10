@@ -24,6 +24,30 @@
           "value": "它表明旧点到后期点的块的归一化 Gram 矩阵收敛到显式对角矩阵 $D_k$，其递减对角元为 $d_1,\\dots,d_{N_k}$；由此确定极限的极端谱。\n\n通过面的递推（每个内部面分裂为三个，面对计数保持不变）计算 $L$ 中的公共邻点，得到精确恒等式。范数估计由 $f_k(v)\\le3\\cdot2^k$、$F_k$ 的行和等于 $2f_k(v)$ 以及对称非负矩阵的行和界得到。"
         }
       },
+      "review": {
+        "boundary_cases": "$t=1$ and $k=0$ included.",
+        "correspondence": {
+          "conclusion": "The matrix identity $Q_{m,k}=(1-2^{-t})D_k+t\\,2^{-m}F_k$ and $\\|Q_{m,k}-D_k\\|\\le3(1+2t)2^{-t}$.",
+          "correspondence": "B_{m,k} (`oldLate`), Q_{m,k}=2^{-m}BB^T, f_k (number of inner faces of G_k with v as a corner), D_k=diag(2^{-k}f_k) and F_k (zero diagonal, off-diagonal entries count the inner faces containing both u and v) all match the Section 3 definitions, with the stage-k face list being exactly the inner faces of G_k. The identity Q=(1-2^{-t})D_k + t·2^{-m}F_k and the bound ‖Q-D_k‖ ≤ 3(1+2t)2^{-t} are stated for all k<m, with 2^{-t} written as ((2:ℝ)^(m-k))⁻¹, and the ℕ exponent is exact because k<m. A direct check of the diagonal, (2^t-1)f_k/2^m = (1-2^{-t})2^{-k}f_k, and of the off-diagonal, t·F_k/2^m, confirms that the encoding is the source's identity.",
+          "definitions": "$G_m$ as in c1; $H=V(G_k)$, $L=V(G_m)\\setminus H$, $B_{m,k}$ the $H\\times L$ adjacency block of $G_m$. $f_k(v)$: number of inner faces of $G_k$ incident with $v$. $F_k$: symmetric, zero diagonal, $F_k(u,v)$ = number of inner faces of $G_k$ containing both $u\\ne v$. $D_k=\\operatorname{diag}(2^{-k}f_k(v))$, $Q_{m,k}=2^{-m}B_{m,k}B_{m,k}^T$. Norm = Euclidean operator norm.",
+          "hypotheses": "$0\\le k<m$ (the standing assumption of Section 2 where $Q_{m,k}$ is defined).",
+          "reviewer": "site-review-7eoCEww7E6NnH2pDA_RUGzmrzyAC9fA0TZGu1V9qxfE",
+          "scope": "Original curated target direct-a077f364a2144a8d91107ee3 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Let $G_m$ be the inner-face Apollonian networks ($G_0$ a plane $K_4$ with outer vertices $a,b,c$ and centre $o$; $G_{m+1}$ inserts a vertex in each inner triangular face joined to its three corners, keeping old edges, outer face never subdivided). For $0\\le k<m$ let $H=V(G_k)$, $L=V(G_m)\\setminus H$ and let $B_{m,k}$ be the $H\\times L$ adjacency block of $G_m$. Let $f_k(v)$ be the number of inner faces of $G_k$ incident with $v$, and let $F_k$ be the symmetric zero-diagonal matrix with $F_k(u,v)$ equal to the number of inner faces of $G_k$ containing both $u\\ne v$. Put $D_k=\\operatorname{diag}(2^{-k}f_k(v):v\\in H)$ and $Q_{m,k}=2^{-m}B_{m,k}B_{m,k}^T$. With $t=m-k$: $Q_{m,k}=(1-2^{-t})D_k+t\\,2^{-m}F_k$ and $\\|Q_{m,k}-D_k\\|\\le3(1+2t)2^{-t}$ (Euclidean operator norm)."
+        },
+        "dependencies": "Face-count recurrences (each inner face splits into three; pair-face counts preserved), $f_k(v)\\le3\\cdot2^k$, row sums of $F_k$ equal to $2f_k(v)$, the row-sum bound for symmetric nonnegative matrices.",
+        "domains": "$m,k$ natural numbers, $t=m-k$ positive integer.",
+        "evidence": {
+          "audit_sha256": "05d1cf4d4bd957291c40350ac66beea79b677ab2b618e4916cd64e38ee8ec075",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f9007bb8605c734b147102d317c8fc622b34ea1d49d2c7971f37344c2aebf35f"
+        },
+        "nonvacuity": "Any $k<m$; verify.py checks the exact integer identity for 26 cutoff–stage pairs.",
+        "preparer": "site-publication-bedbe2107262d6c06b0e4c03f8426e0b1ab68599",
+        "reviewer": "site-review-7eoCEww7E6NnH2pDA_RUGzmrzyAC9fA0TZGu1V9qxfE",
+        "source_sha256": "1ffac3521f335b57e233a923ba962d4d9c2f6b065e8619e60077a8398203208c",
+        "target_digest": "72a0c1beacd89c72bde95e7a84479d7336210482592de73defb1dba6d42733f1"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "bedbe2107262d6c06b0e4c03f8426e0b1ab68599",
         "sha256": "1ffac3521f335b57e233a923ba962d4d9c2f6b065e8619e60077a8398203208c"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "72a0c1beacd89c72bde95e7a84479d7336210482592de73defb1dba6d42733f1"
     }
   }
